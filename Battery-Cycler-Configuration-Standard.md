@@ -7,7 +7,7 @@ Our goal from this project is to standardize the way we interact with battery te
 
 
 
-Main features
+## Main features
 
 Standard configuration file ([Github Url](https://github.com/amplabs-ai/schema-mapping/blob/main/sampleConfig.yaml)) in YAML format which enables users to create their testing procedures.
 A list of built-in drivers which handles the communication with the battery testing equipment.
@@ -18,14 +18,14 @@ Using a single format, developers will be able to interact with cyclers easily. 
 Companies won't have to worry about updating their libraries in case of any new firmware updates. We want to make sure that we constantly update our library.
 
 
-Current Status
+## Current Status
 
 Created the initial format of the standard configuration file
 Developed an architecture that will enable us to easily add drivers for specific equipment
 Integrated the Maccor plugin by using [pymacnet](https://github.com/BattGenie/pymacnet) from BattGenie
 
 
-Next Steps
+## Next Steps
 
 Test the Maccor integration with live instruments
 integrate [pycti](https://github.com/BattGenie/pycti) from BattGenie which will enable us to support Arbin instruments
